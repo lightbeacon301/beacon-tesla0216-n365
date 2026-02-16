@@ -1,0 +1,10 @@
+name: Tesla Pulse 365
+on:
+  schedule:
+    - cron: '* * * * *'
+  workflow_dispatch:
+jobs:
+  pulse:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo 'Beacon 365/369 Active'
